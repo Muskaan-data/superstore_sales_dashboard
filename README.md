@@ -4,19 +4,6 @@ An interactive Power BI dashboard analyzing multi-year Superstore performance (2
 
 ---
 
-## Dashboard Previews
-
-### 1. Overview
-![Overview Dashboard](assets/overview.png)
-
-### 2. Diagnostic Analysis
-![Diagnostic Analysis](assets/diagnostic-analysis.png)
-
-### 3. Strategic Recommendations & Action Plan
-![Strategic Recommendations](assets/recommendations.png)
-
----
-
 ## Key Metrics (2011–2014)
 
 | Metric | Value | Notes |
